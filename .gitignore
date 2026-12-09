@@ -22,3 +22,4 @@ target
 
 # Trunk build output
 dist/
+.cargo/
